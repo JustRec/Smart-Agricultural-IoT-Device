@@ -1,0 +1,5 @@
+Flask
+cloudevents
+tensorflow
+tensorflow_hub
+numpy
